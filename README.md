@@ -7,7 +7,7 @@ Software Developer
 Software developer with a strong foundation in computer engineering, driven by a passion for machine learning, data science, and AI. Skilled in backend development, database management, and API design, I enjoy leveraging data-driven techniques for statistical analysis, predictive modeling, and crafting solutions to real-world challenges. Always learning and focused on building impactful, efficient systems that make a difference.
 
 * 🌍  I'm based in Manila, Philippines
-* 🖥️  See my portfolio at [Gerome Andrew Ducduc](http://magical-biscochitos-9a980f.netlify.app/)
+* 🖥️  See my portfolio at [Gerome Andrew Ducduc](https://gerome-andrew-ducduc.vercel.app/)
 * ✉️  You can contact me at [geromeandrew7@gmail.com](mailto:geromeandrew7@gmail.com)
 
 ### Skills
