@@ -1,24 +1,71 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Gerome Andrew Ducduc
-============================================================================================================================================
+<div align="center">
 
-Software Developer
-------------------
+<sub>&lt; GAD /&gt; &nbsp; · &nbsp; SOFTWARE ENGINEER &nbsp; · &nbsp; PHILIPPINES</sub>
 
-Software developer with a strong foundation in computer engineering, driven by a passion for machine learning, data science, and AI. Skilled in backend development, database management, and API design, I enjoy leveraging data-driven techniques for statistical analysis, predictive modeling, and crafting solutions to real-world challenges. Always learning and focused on building impactful, efficient systems that make a difference.
+# Hi, I'm Gerome Andrew Ducduc.
 
-* 🌍  I'm based in Manila, Philippines
-* 🖥️  See my portfolio at [Gerome Andrew Ducduc](https://gerome-andrew-ducduc.vercel.app/)
-* ✉️  You can contact me at [geromeandrew7@gmail.com](mailto:geromeandrew7@gmail.com)
+### Building thoughtful software for real-world workflows.
 
-### Skills
+I build full-stack applications and APIs for enterprise workflows,<br />
+and AI-powered tools that turn complex information into useful work.
 
+[![Open to software engineering opportunities](https://img.shields.io/badge/●_Open_to-software_engineering_opportunities-536878?style=for-the-badge&labelColor=4a4a4a)](mailto:geromeandrew7@gmail.com)
 
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode.svg" width="36" height="36" alt="VS Code" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="Fast API" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a><a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Laravel" /></a><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" width="36" height="36" alt="PyTorch" /></a><a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" width="36" height="36" alt="TensorFlow" /></a>
-</p>
+[Email](mailto:geromeandrew7@gmail.com) &nbsp; · &nbsp; [LinkedIn](https://linkedin.com/in/gerome-andrew-ducduc) &nbsp; · &nbsp; [GitHub](https://github.com/geromeandrew)
 
+</div>
 
-### Socials
+<br />
 
-<p align="left"> <a href="https://www.github.com/geromeandrew" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/gerome-andrew-ducduc" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+## `01.` A little about me
 
+I'm a software engineer with **3+ years of experience** building across the stack—from React interfaces and backend APIs to database-backed workflows and background jobs. I've worked on software for telecom finance, investing, and business operations, as well as AI-assisted document and estimating workflows.
+
+```ts
+const gerome = {
+  role: "Software Engineer",
+  basedIn: "Bulacan, Philippines",
+  stack: ["Python", "TypeScript", "React", ".NET", "PostgreSQL"],
+  focus: ["Enterprise applications", "Backend APIs", "Applied AI"],
+};
+```
+
+## `02.` Selected work
+
+**01 / Finance Operations Portal** · `React` `TypeScript` `Express` `PostgreSQL`  
+An internal portal for a telecommunications client, bringing file submissions, processing status, and finance reports into one place.
+
+**02 / AI-Assisted Construction Estimating** · `Claude` `OpenAI` `TypeScript` `Supabase`  
+A workflow that turns construction drawings into quantity takeoffs and draft pricing for estimator review, supported by recoverable background jobs.
+
+**03 / Investment Platform** · `React` `ASP.NET Core` `MySQL`  
+Investor, issuer, and administrator workflows spanning account verification, onboarding, and transaction history.
+
+**04 / Document Q&A Chatbot** · `Python` `LangChain` `FastAPI` `React`  
+A retrieval-augmented chatbot connecting document ingestion and open-source model inference to a React interface.
+
+## `03.` Tools of the trade
+
+| | |
+| :--- | :--- |
+| **Languages** | Python · TypeScript · JavaScript · C# · SQL |
+| **Frontend** | React · HTML / CSS · Tailwind CSS |
+| **Backend & data** | FastAPI · Django · ASP.NET Core · Express · PostgreSQL · SQL Server |
+| **Applied AI** | RAG · LangChain · LangGraph · LLM integration · Semantic search |
+| **Delivery** | Git · Automated testing · Background jobs · Process automation |
+
+<br />
+
+<div align="center">
+
+## Let's build something great together.
+
+Open to software engineering opportunities in **full-stack development**,<br />
+**enterprise systems**, and **applied AI**.
+
+[Get in touch →](mailto:geromeandrew7@gmail.com) &nbsp; · &nbsp; [Connect on LinkedIn →](https://linkedin.com/in/gerome-andrew-ducduc)
+
+<br />
+<sub>DESIGNED & BUILT BY GEROME ANDREW DUCDUC &nbsp; · &nbsp; &lt; GAD /&gt;</sub>
+
+</div>
