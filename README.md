@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>&lt; GAD /&gt; &nbsp; · &nbsp; SOFTWARE ENGINEER &nbsp; · &nbsp; PHILIPPINES</sub>
+<sub>SOFTWARE ENGINEER &nbsp; · &nbsp; AI ENGINEER &nbsp; · &nbsp; PHILIPPINES</sub>
 
 # Hi, I'm Gerome Andrew Ducduc.
 
